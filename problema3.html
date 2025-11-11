@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 3: Total de compra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Problema 3: Total de compra en supermercado</h1>
+        </header>
+        
+        <main>
+            <div class="problem-container">
+                <h2 class="problem-title">Calculadora de Total de Compra</h2>
+                <p class="problem-description">
+                    Este programa calcula el total a pagar en el supermercado. Primero ingresa la cantidad de productos,
+                    luego el precio de cada uno.
+                </p>
+                
+                <form id="shopping-form">
+                    <div class="form-group">
+                        <label for="product-count">¿Cuántos productos va a pagar?</label>
+                        <input type="number" id="product-count" min="1" required>
+                    </div>
+                    
+                    <button type="submit" id="enter-prices-btn">Ingresar Precios</button>
+                </form>
+                
+                <div id="price-inputs" style="display: none;">
+                    <h3>Ingrese los precios de los productos:</h3>
+                    <div id="price-fields"></div>
+                    <button type="button" id="calculate-total">Calcular Total</button>
+                </div>
+                
+                <div id="result" class="result" style="display: none;">
+                    <h3>Resultado:</h3>
+                    <p id="result-text"></p>
+                </div>
+            </div>
+            
+            <a href="index.html" class="back-link">Volver al Menú Principal</a>
+        </main>
+        
+        <footer>
+            <p>© 2025 - Desarrollo de Software V</p>
+        </footer>
+    </div>
+    
+    <script src="problema3.js"></script>
+</body>
+</html>

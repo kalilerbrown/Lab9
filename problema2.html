@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 2: Día de la semana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Problema 2: Identificación del día de la semana</h1>
+        </header>
+        
+        <main>
+            <div class="problem-container">
+                <h2 class="problem-title">Identificador de Días de la Semana</h2>
+                <p class="problem-description">
+                    Este programa solicita un número del 1 al 7 y muestra el día de la semana correspondiente.
+                    (1=Lunes, 2=Martes, 3=Miércoles, 4=Jueves, 5=Viernes, 6=Sábado, 7=Domingo)
+                </p>
+                
+                <form id="day-form">
+                    <div class="form-group">
+                        <label for="day-number">Ingrese un número (1-7):</label>
+                        <input type="number" id="day-number" min="1" max="7" required>
+                    </div>
+                    
+                    <button type="submit">Identificar Día</button>
+                </form>
+                
+                <div id="result" class="result" style="display: none;">
+                    <h3>Resultado:</h3>
+                    <p id="result-text"></p>
+                </div>
+            </div>
+            
+            <a href="index.html" class="back-link">Volver al Menú Principal</a>
+        </main>
+        
+        <footer>
+            <p>© 2025 - Desarrollo de Software V</p>
+        </footer>
+    </div>
+    
+    <script src="problema2.js"></script>
+</body>
+</html>

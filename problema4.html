@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 4: Promedio de notas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Problema 4: Promedio de notas para N estudiantes</h1>
+        </header>
+        
+        <main>
+            <div class="problem-container">
+                <h2 class="problem-title">Calculadora de Promedios para Múltiples Estudiantes</h2>
+                <p class="problem-description">
+                    Este programa calcula el promedio de dos notas para una cantidad N de estudiantes.
+                </p>
+                
+                <form id="students-form">
+                    <div class="form-group">
+                        <label for="student-count">Ingrese la cantidad de estudiantes:</label>
+                        <input type="number" id="student-count" min="1" required>
+                    </div>
+                    
+                    <button type="submit" id="enter-grades-btn">Ingresar Notas</button>
+                </form>
+                
+                <div id="grade-inputs" style="display: none;">
+                    <h3>Ingrese las notas de los estudiantes:</h3>
+                    <div id="grade-fields"></div>
+                    <button type="button" id="calculate-averages">Calcular Promedios</button>
+                </div>
+                
+                <div id="result" class="result" style="display: none;">
+                    <h3>Resultados:</h3>
+                    <div id="result-text"></div>
+                </div>
+            </div>
+            
+            <a href="index.html" class="back-link">Volver al Menú Principal</a>
+        </main>
+        
+        <footer>
+            <p>© 2025 - Desarrollo de Software V</p>
+        </footer>
+    </div>
+    
+    <script src="problema4.js"></script>
+</body>
+</html>
